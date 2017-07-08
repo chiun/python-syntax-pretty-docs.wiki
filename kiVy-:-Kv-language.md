@@ -19,6 +19,9 @@ Rules use indentation for delimitation, as python. **4 spaces**
 * *root* refers to the base widget/template in the current rule
 * *self* always refer to the current widget
 
+:cat:
+
+
 ## Special syntaxes
 
 There are two special syntaxes to define values for the whole Kv context:
