@@ -26,7 +26,7 @@ Rules use indentation for delimitation, as python. **4 spaces**
 
 There are two special syntaxes to define values for the whole Kv context:
 
-To access python modules and classes from kv,
+**To** access python modules and classes from kv,
 
 ```
 #:import name x.y.z
@@ -41,7 +41,7 @@ import numpy as np
 ```
 in python.
 
-To set a global value, `#:set name value` is equivalent to: `name = value` in python.
+**To** set a global value, `#:set name value` is equivalent to: `name = value` in python.
 
 
 ## Instantiate children
