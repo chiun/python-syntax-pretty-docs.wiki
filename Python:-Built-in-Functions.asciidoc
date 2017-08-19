@@ -23,9 +23,28 @@ Return a Boolean value, i.e. one of True or False. x is converted using the stan
 .An example table
 [options="header,footer"]
 |=======================
-|Col 1|Col 2      |Col 3
-|1    |Item 1     |a
-|2    |Item 2     |b
-|3    |Item 3     |c
+|Col 1|Col 2      |c 3
+|1    |Item 1     |w
+|2   |Item 2     |f
+|3    |Item 3   |q
 |6    |Three items|d
+|ascii(object)|f|Return a Boolean value, i.e. one of True or False. x is converted using the standard truth testing procedure. 
 |=======================
+
+
+[grid="rows",format="csv"]
+[options="header",cols="^,<,<s,<,>m"]
+|===========================
+ID,FName,LName,Address,Phone
+1,Vasya,Pupkin,London,+123
+2,X,Y,"A,B",45678
+|===========================
+
+.CSV data, 15% each column
+[format="csv",width="60%",cols="4"]
+[frame="topbot",grid="none"]
+|======
+1,2,3,4
+a,b,c,d
+A,B,C,D
+|======
