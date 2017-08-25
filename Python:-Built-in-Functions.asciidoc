@@ -34,6 +34,8 @@ Return a Boolean value, i.e. one of True or False. x is converted using the stan
 .Dealing with iterables
 |=======================
 |name|desc
+|all(iterable)|Return True if all elements of the iterable are true (or if the iterable is empty). 
+|any(iterable)|Return True if any element of the iterable is true. If the iterable is empty, return False. 
 |filter(function, iterable)|Construct an iterator from those elements of iterable for which function returns true. 
 Note that filter(function, iterable) is equivalent to the generator expression (item for item in iterable if function(item)) if function is not None and (item for item in iterable if item) if function isNone.
     
