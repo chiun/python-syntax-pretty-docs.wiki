@@ -31,6 +31,13 @@ Return a Boolean value, i.e. one of True or False. x is converted using the stan
 |ascii(object)|f|Return a Boolean value, i.e. one of True or False. x is converted using the standard truth testing procedure. 
 |=======================
 
+.Dealing with iterables
+|=======================
+|name|desc
+|filter(function, iterable)|Construct an iterator from those elements of iterable for which function returns true. 
+Note that filter(function, iterable) is equivalent to the generator expression (item for item in iterable if function(item)) if function is not None and (item for item in iterable if item) if function isNone.
+    
+|=======================
 
 [grid="rows",format="csv"]
 [options="header",cols="^,<,<s,<,>m"]
