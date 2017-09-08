@@ -12,6 +12,8 @@ https://docs.python.org/3/library/functions.html
 |any(iterable)|Return True if any element of the iterable is true. If the iterable is empty, return False. 
 |filter(function, iterable)|Construct an iterator from those elements of iterable for which function returns true. 
 Note that filter(function, iterable) is equivalent to the generator expression (item for item in iterable if function(item)) if function is not None and (item for item in iterable if item) if function is None.
+|class bytearray([source[, encoding[, errors]]])
+|Return a new array of bytes. The bytearray class is a mutable sequence of integers in the range 0 <= x < 256. The optional source parameter can be used to initialize the array in a few different ways …
 |class dict(**kwarg)
 
 class dict(mapping, **kwarg)
