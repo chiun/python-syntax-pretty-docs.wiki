@@ -85,7 +85,6 @@ GridLayout:
 ## Event Bindings
 
 ```
-
 Widget:
     on_size: my_callback()
 ```
@@ -166,7 +165,7 @@ Consider the code below in my.kv:
 ```
 In myapp.py:
 
-```
+```python
 class MyFirstWidget(BoxLayout):
 
     txt_inpt = ObjectProperty(None)
@@ -197,7 +196,7 @@ There is a simpler way to access objects with id tags in Kv using the ids lookup
     on_release: root.hulk_smash()
 ```
 In your python code:
-```
+```python
 class Marvel(BoxLayout):
 
     def hulk_smash(self):
