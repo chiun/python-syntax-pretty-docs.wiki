@@ -1,0 +1,110 @@
+# For 3.6
+
+https://docs.python.org/3/library/functions.html
+
+
+
+## Dealing with iterables and collections
+
+
+[**all** (iterable)](https://docs.python.org/3.6/library/functions.html#all)
+
+Return True if all elements of the iterable are true (or if the iterable is empty). 
+
+[**any** (iterable)](https://docs.python.org/3.6/library/functions.html#any)
+
+Return True if any element of the iterable is true. If the iterable is empty, return False. 
+
+filter(function, iterable)
+Construct an iterator from those elements of iterable for which function returns true. 
+Note that filter(function, iterable) is equivalent to the generator expression (item for item in iterable if function(item)) if function is not None and (item for item in iterable if item) if function is None.
+
+class bytearray([source[, encoding[, errors]]])
+
+Return a new array of bytes. The bytearray class is a mutable sequence of integers in the range 0 <= x < 256. The optional source parameter can be used to initialize the array in a few different ways …
+
+class dict(**kwarg)
+
+class dict(mapping, **kwarg)
+
+class dict(iterable, **kwarg)
+
+Create a new dictionary. The dict object is the dictionary class. See dict and Mapping Types — dict for documentation about this class.
+For other containers see the built-in list, set, and tuple classes, as well as the collections module.
+
+enumerate(iterable, start=0)
+
+Return an enumerate object. iterable must be a sequence, an iterator, or some other object which supports iteration. The __next__() method of the iterator returned by enumerate() returns a tuple containing a count (from start which defaults to 0) and the values obtained from iterating over iterable.
+
+class frozenset([iterable])
+
+Return a new frozenset object, optionally with elements taken from iterable. frozenset is a built-in class. See frozenset and Set Types — set, frozenset for documentation about this class.
+
+iter(object[, sentinel])
+
+Return an iterator object. The first argument is interpreted very differently depending on the presence of the second argument. Without a second argument, object must be a collection object which supports the iteration protocol (the __iter__() method), or it must support the sequence protocol (the __getitem__() method with integer arguments starting at 0). If it does not support either of those protocols, TypeError is raised. If the second argument, sentinel, is given, then object must be a callable object. The iterator created in this case will call object with no arguments for each call to its __next__() method; if the value returned is equal to sentinel, StopIteration will be raised, otherwise the value will be returned.
+See also Iterator Types.
+One useful application of the second form of iter() is to read lines of a file until a certain line is reached. 
+
+len(s)
+
+Return the length (the number of items) of an object. The argument may be a sequence (such as a string, bytes, tuple, list, or range) or a collection (such as a dictionary, set, or frozen set).
+
+class list([iterable])
+
+Rather than being a function, list is actually a mutable sequence type, as documented in Lists and Sequence Types — list, tuple, range.
+
+map(function, iterable, …)
+
+Return an iterator that applies function to every item of iterable, yielding the results. If additional iterable arguments are passed, function must take that many arguments and is applied to the items from all iterables in parallel. With multiple iterables, the iterator stops when the shortest iterable is exhausted. For cases where the function inputs are already arranged into argument tuples, see itertools.starmap().
+
+max(iterable, *[, key, default])
+
+max(arg1, arg2, *args[, key])
+
+Return the largest item in an iterable or the largest of two or more arguments. The key argument specifies a one-argument ordering function like that used for list.sort()
+
+min(iterable, *[, key, default])
+
+min(arg1, arg2, *args[, key])
+
+Return the smallest item in an iterable or the smallest of two or more arguments.
+
+next(iterator[, default])
+
+Retrieve the next item from the iterator by calling its __next__() method. If default is given, it is returned if the iterator is exhausted, otherwise StopIteration is raised.
+
+range(stop)
+
+range(start, stop[, step])
+
+Rather than being a function, range is actually an immutable sequence type, as documented in Ranges and Sequence Types — list, tuple, range.
+
+reversed(seq)
+
+Return a reverse iterator. seq must be an object which has a __reversed__() method or supports the sequence protocol (the __len__() method and the __getitem__() method with integer arguments starting at 0).
+
+sorted(iterable, *, key=None, reverse=False)
+
+Return a new sorted list from the items in iterable.
+key specifies a function of one argument that is used to extract a comparison key from each list element: key=str.lower. The default value is None (compare the elements directly).
+
+class slice(stop)
+
+class slice(start, stop[, step])
+
+Return a slice object representing the set of indices specified by range(start, stop, step). Slice objects are also generated when extended indexing syntax is used. For example: a[start:stop:step] or a[start:stop, i]. See itertools.islice() for an alternate version that returns an iterator.
+
+sum(iterable[, start])
+
+Sums start and the items of an iterable from left to right and returns the total. start defaults to 0. The iterable’s items are normally numbers, and the start value is not allowed to be a string.
+
+tuple([iterable])
+
+Rather than being a function, tuple is actually an immutable sequence type, as documented in Tuples and Sequence Types — list, tuple, range.
+
+zip(*iterables)
+
+Make an iterator that aggregates elements from each of the iterables.
+Returns an iterator of tuples, where the i-th tuple contains the i-th element from each of the argument sequences or iterables. The iterator stops when the shortest input iterable is exhausted. With a single iterable argument, it returns an iterator of 1-tuples. With no arguments, it returns an empty iterator. x2, y2 = zip(*zip(x, y)) - zip-unzip (all args are lists)
+
