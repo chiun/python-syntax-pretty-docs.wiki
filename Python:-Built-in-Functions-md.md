@@ -15,15 +15,15 @@ Return True if all elements of the iterable are true (or if the iterable is empt
 
 Return True if any element of the iterable is true. If the iterable is empty, return False. 
 
-[class **bytearray** ([source[, encoding[, errors]]])  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **bytearray** ([source[, encoding[, errors]]])  ](https://docs.python.org/3.6/library/functions.html#bytearray)
 
 Return a new array of bytes. The bytearray class is a mutable sequence of integers in the range 0 <= x < 256. The optional source parameter can be used to initialize the array in a few different ways …
 
-[class **dict** (**kwarg)  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **dict** (**kwarg)  ](https://docs.python.org/3.6/library/functions.html#func-dict)
 
-[class **dict** (mapping, **kwarg)  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **dict** (mapping, **kwarg)  ](https://docs.python.org/3.6/library/functions.html#func-dict)
 
-[class **dict** (iterable, **kwarg)  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **dict** (iterable, **kwarg)  ](https://docs.python.org/3.6/library/functions.html#func-dict)
 
 Create a new dictionary. The dict object is the dictionary class. See dict and Mapping Types — dict for documentation about this class.
 For other containers see the built-in list, set, and tuple classes, as well as the collections module.
@@ -37,7 +37,7 @@ Return an enumerate object. iterable must be a sequence, an iterator, or some ot
 Construct an iterator from those elements of iterable for which function returns true. 
 Note that filter(function, iterable) is equivalent to the generator expression (item for item in iterable if function(item)) if function is not None and (item for item in iterable if item) if function is None.
 
-[class **frozenset** ([iterable])  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **frozenset** ([iterable])  ](https://docs.python.org/3.6/library/functions.html#frozenset)
 
 Return a new frozenset object, optionally with elements taken from iterable. frozenset is a built-in class. See frozenset and Set Types — set, frozenset for documentation about this class.
 
@@ -51,7 +51,7 @@ One useful application of the second form of iter() is to read lines of a file u
 
 Return the length (the number of items) of an object. The argument may be a sequence (such as a string, bytes, tuple, list, or range) or a collection (such as a dictionary, set, or frozen set).
 
-[class **list** ([iterable])  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **list** ([iterable])  ](https://docs.python.org/3.6/library/functions.html#list)
 
 Rather than being a function, list is actually a mutable sequence type, as documented in Lists and Sequence Types — list, tuple, range.
 
@@ -90,9 +90,9 @@ Return a reverse iterator. seq must be an object which has a __reversed__() meth
 Return a new sorted list from the items in iterable.
 key specifies a function of one argument that is used to extract a comparison key from each list element: key=str.lower. The default value is None (compare the elements directly).
 
-[class **slice** (stop)  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **slice** (stop)  ](https://docs.python.org/3.6/library/functions.html#slice)
 
-[class **slice** (start, stop[, step])  ](https://docs.python.org/3.6/library/functions.html#class)
+[class **slice** (start, stop[, step])  ](https://docs.python.org/3.6/library/functions.html#slice)
 
 Return a slice object representing the set of indices specified by range(start, stop, step). Slice objects are also generated when extended indexing syntax is used. For example: a[start:stop:step] or a[start:stop, i]. See itertools.islice() for an alternate version that returns an iterator.
 
