@@ -109,3 +109,165 @@ Rather than being a function, tuple is actually an immutable sequence type, as d
 Make an iterator that aggregates elements from each of the iterables.
 Returns an iterator of tuples, where the i-th tuple contains the i-th element from each of the argument sequences or iterables. The iterator stops when the shortest input iterable is exhausted. With a single iterable argument, it returns an iterator of 1-tuples. With no arguments, it returns an empty iterator. x2, y2 = zip(*zip(x, y)) - zip-unzip (all args are lists)
 
+
+## Objects in general
+
+
+
+[**ascii** (object)  ](https://docs.python.org/3.6/library/functions.html#ascii)
+
+As repr(), return a string containing a printable representation of an object, but escape the non-ASCII characters in the string returned by repr() using \x, \u or \U escapes. This generates a string similar to that returned by repr() in Python 2.
+
+[class **bool([x])
+
+Return a Boolean value, i.e. one of True or False. x is converted using the standard truth testing procedure. 
+
+[**callable** (object)  ](https://docs.python.org/3.6/library/functions.html#callable)
+
+Return True if the object argument appears callable, False if not. 
+
+[**classmethod** (function)  ](https://docs.python.org/3.6/library/functions.html#classmethod)
+
+Transform a method into a class method (almost like **static** method). A class method receives the class as implicit first argument, just like an instance method receives the instance. Decorator!!!
+
+[**delattr** (object, name)  ](https://docs.python.org/3.6/library/functions.html#delattr)
+
+This is a relative of setattr(). The function deletes the named attribute. For example, delattr(x, 'foobar') is equivalent to del x.foobar.
+
+[**dir** ([object])  ](https://docs.python.org/3.6/library/functions.html#dir)
+
+Without arguments, return the list of names in the current local scope. With an argument, attempt to return a list of valid attributes for that object.
+
+[**format** (value[, format_spec])  ](https://docs.python.org/3.6/library/functions.html#format)
+
+Convert a value to a “formatted” representation, as controlled by format_spec. The interpretation of format_spec will depend on the type of the value argument, however there is a standard formatting syntax that is used by most built-in types: Format Specification Mini-Language.
+
+
+[**getattr** (object, name[, default])  ](https://docs.python.org/3.6/library/functions.html#getattr)
+
+Return the value of the named attribute of object. name must be a string. If the string is the name of one of the object’s attributes, the result is the value of that attribute. For example, getattr(x, 'foobar') is equivalent tox.foobar. If the named attribute does not exist, default is returned if provided, otherwise AttributeError is raised.
+
+[**globals** ()  ](https://docs.python.org/3.6/library/functions.html#globals)
+
+Return a dictionary representing the current global symbol table. This is always the dictionary of the current module (inside a function or method, this is the module where it is defined, not the module from which it is called).
+[**hasattr** (object, name)  ](https://docs.python.org/3.6/library/functions.html#hasattr)
+
+The arguments are an object and a string. The result is True if the string is the name of one of the object’s attributes, False if not. (This is implemented by calling getattr(object, name) and seeing whether it raises an AttributeError or not.)
+
+[**hash** (object)  ](https://docs.python.org/3.6/library/functions.html#hash)
+
+Return the hash value of the object (if it has one). Hash values are integers. 
+
+
+[**help** ([object])  ](https://docs.python.org/3.6/library/functions.html#help)
+
+Invoke the built-in help system. (This function is intended for interactive use.) 
+- no argument is given: the interactive help system starts on the interpreter console. 
+- argument is a string: then the string is looked up as the name of a module, function, class, method, keyword, or documentation topic, and a help page is printed on the console. 
+- argument is any other kind of object: a help page on the object is generated.
+
+[**id** (object)  ](https://docs.python.org/3.6/library/functions.html#id)
+
+Return the “identity” of an object. This is an integer which is guaranteed to be unique and constant for this object during its lifetime. Two objects with non-overlapping lifetimes may have the same id() value.
+
+
+
+[**isinstance** (object, classinfo)  ](https://docs.python.org/3.6/library/functions.html#isinstance)
+
+Return true if the object argument is an instance of the classinfo argument, or of a (direct, indirect or virtual) subclass thereof. If object is not an object of the given type, the function always returns false. If classinfo is a tuple of type objects (or recursively, other such tuples), return true if object is an instance of any of the types. If classinfo is not a type or tuple of types and such tuples, a TypeError exception is raised.
+
+[**issubclass** (class, classinfo)  ](https://docs.python.org/3.6/library/functions.html#issubclass)
+
+Return true if class is a subclass (direct, indirect or virtual) of classinfo. A class is considered a subclass of itself. classinfo may be a tuple of class objects, in which case every entry in classinfo will be checked. In any other case, a TypeError exception is raised.
+
+[**locals** ()  ](https://docs.python.org/3.6/library/functions.html#locals)
+
+Update and return a dictionary representing the current local symbol table. Free variables are returned by locals() when it is called in function blocks, but not in class blocks.
+
+*Note*
+
+The contents of this dictionary should not be modified; changes may not affect the values of local and free variables used by the interpreter.
+[**memoryview** (obj)  ](https://docs.python.org/3.6/library/functions.html#memoryview)
+
+Return a “memory view” object created from the given argument. See Memory Views for more information.
+
+[class **object**]((https://docs.python.org/3.6/library/functions.html#object)
+
+Return a new featureless object. object is a base for all classes. It has the methods that are common to all instances of Python classes. This function does not accept any arguments.
+
+*Note*
+ 
+object does not have a __dict__, so you can’t assign arbitrary attributes to an instance of the object class.
+
+[class **property**(fget=None, fset=None, fdel=None, doc=None)  ](https://docs.python.org/3.6/library/functions.html#property)
+
+Return a property attribute.
+fget is a function for getting an attribute value. fset is a function for setting an attribute value. fdel is a function for deleting an attribute value. And doc creates a docstring for the attribute.
+```python
+@property
+def voltage(self):
+    """Get the current voltage."""
+    return self._voltage
+```
+The @property decorator turns the voltage() method into a “getter” for a read-only attribute with the same name, and it sets the docstring for voltage to “Get the current voltage.”
+A property object has **getter**, **setter**, and **deleter** methods usable as decorators that create a copy of the property with the corresponding accessor function set to the decorated function. 
+
+[**repr** (object)  ](https://docs.python.org/3.6/library/functions.html#repr)
+
+Return a string containing a printable representation of an object. For many types, this function makes an attempt to return a string that would yield an object with the same value when passed to eval(), otherwise the representation is a string enclosed in angle brackets that contains the name of the type of the object together with additional information often including the name and address of the object. A class can control what this function returns for its instances by defining a \_\_repr\_\_() method.
+
+[**setattr** (object, name, value)  ](https://docs.python.org/3.6/library/functions.html#setattr)
+
+This is the counterpart of getattr(). The arguments are an object, a string and an arbitrary value. The string may name an existing attribute or a new attribute. The function assigns the value to the attribute, provided the object allows it. For example, setattr(x, 'foobar', 123) is equivalent to x.foobar = 123.
+
+[**staticmethod** (function)  ](https://docs.python.org/3.6/library/functions.html#staticmethod)
+
+Return a static method for function.
+
+[class **str(object=”)
+
+[class **str(object=b”, encoding=’utf-8’, errors=’strict’)
+
+Return a str version of object. See str() for details.
+
+[**super** ([type[, object-or-type]])  ](https://docs.python.org/3.6/library/functions.html#super)
+
+Return a proxy object that delegates method calls to a parent or sibling class of type. This is useful for accessing inherited methods that have been overridden in a class. The search order is same as that used by getattr()except that the type itself is skipped.
+For practical suggestions on how to design cooperative classes using super(), see [guide to using super()](https://rhettinger.wordpress.com/2011/05/26/super-considered-super/).
+
+[class **type**(object)](https://docs.python.org/3.6/library/functions.html#type)
+
+[class **type**(name, bases, dict)](https://docs.python.org/3.6/library/functions.html#type)
+
+With one argument, return the type of an object. The return value is a type object and generally the same object as returned by object.\_\_class\_\_.
+The isinstance() built-in function is recommended for testing the type of an object, because it takes subclasses into account.
+With three arguments, return a new type object. 
+
+[**vars** ([object])  ](https://docs.python.org/3.6/library/functions.html#vars)
+
+Return the __dict__ attribute for a module, class, instance, or any other object with a __dict__ attribute.
+
+[**\_** \_import\_\_(name, globals=None, locals=None, fromlist=(), level=0)  \](https://docs.python.org/3.6/library/functions.html#import)
+
+*Note*
+ 
+This is an advanced function that is not needed in everyday Python programming, unlike importlib.import_module().
+This function is invoked by the import statement. 
+
+
+
+
+## Input-output
+
+
+
+[**print** (*objects, sep=’ ‘, end=’\n’, file=sys.stdout, flush=False)  ](https://docs.python.org/3.6/library/functions.html#print)
+
+Print objects to the text stream file, separated by sep and followed by end. sep, end, file and flush, if present, must be given as keyword arguments.
+All non-keyword arguments are converted to strings like str() does and written to the stream, separated by sep and followed by end. Both sep and end must be strings; they can also be None, which means to use the default values. If no objects are given, print() will just write end.
+The file argument must be an object with a write(string) method; if it is not present or None, sys.stdout will be used.
+
+
+
+
+
