@@ -118,7 +118,7 @@ Returns an iterator of tuples, where the i-th tuple contains the i-th element fr
 
 As repr(), return a string containing a printable representation of an object, but escape the non-ASCII characters in the string returned by repr() using \x, \u or \U escapes. This generates a string similar to that returned by repr() in Python 2.
 
-[class **bool([x])
+[class **bool** ([x])](https://docs.python.org/3.6/library/functions.html#bool)
 
 Return a Boolean value, i.e. one of True or False. x is converted using the standard truth testing procedure. 
 
@@ -150,6 +150,7 @@ Return the value of the named attribute of object. name must be a string. If the
 [**globals** ()  ](https://docs.python.org/3.6/library/functions.html#globals)
 
 Return a dictionary representing the current global symbol table. This is always the dictionary of the current module (inside a function or method, this is the module where it is defined, not the module from which it is called).
+
 [**hasattr** (object, name)  ](https://docs.python.org/3.6/library/functions.html#hasattr)
 
 The arguments are an object and a string. The result is True if the string is the name of one of the object’s attributes, False if not. (This is implemented by calling getattr(object, name) and seeing whether it raises an AttributeError or not.)
@@ -187,11 +188,12 @@ Update and return a dictionary representing the current local symbol table. Free
 *Note*
 
 The contents of this dictionary should not be modified; changes may not affect the values of local and free variables used by the interpreter.
+
 [**memoryview** (obj)  ](https://docs.python.org/3.6/library/functions.html#memoryview)
 
 Return a “memory view” object created from the given argument. See Memory Views for more information.
 
-[class **object**]((https://docs.python.org/3.6/library/functions.html#object)
+[class **object**()](https://docs.python.org/3.6/library/functions.html#object)
 
 Return a new featureless object. object is a base for all classes. It has the methods that are common to all instances of Python classes. This function does not accept any arguments.
 
@@ -247,7 +249,7 @@ With three arguments, return a new type object.
 
 Return the __dict__ attribute for a module, class, instance, or any other object with a __dict__ attribute.
 
-[**\_** \_import\_\_(name, globals=None, locals=None, fromlist=(), level=0)  \](https://docs.python.org/3.6/library/functions.html#import)
+[**\_\_import\_\_**(name, globals=None, locals=None, fromlist=(), level=0)](https://docs.python.org/3.6/library/functions.html#import)
 
 *Note*
  
