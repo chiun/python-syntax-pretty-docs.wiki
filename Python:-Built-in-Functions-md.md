@@ -224,9 +224,9 @@ This is the counterpart of getattr(). The arguments are an object, a string and 
 
 Return a static method for function.
 
-[class **str(object=”)
+[class **str**(object=”)](https://docs.python.org/3.6/library/functions.html#str)
 
-[class **str(object=b”, encoding=’utf-8’, errors=’strict’)
+[class **str**(object=b”, encoding=’utf-8’, errors=’strict’)](https://docs.python.org/3.6/library/functions.html#str)
 
 Return a str version of object. See str() for details.
 
