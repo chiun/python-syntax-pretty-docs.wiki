@@ -218,6 +218,9 @@ A property object has **getter**, **setter**, and **deleter** methods usable as 
 
 Return a string containing a printable representation of an object. For many types, this function makes an attempt to return a string that would yield an object with the same value when passed to eval(), otherwise the representation is a string enclosed in angle brackets that contains the name of the type of the object together with additional information often including the name and address of the object. A class can control what this function returns for its instances by defining a \_\_repr\_\_() method.
 
+[class **set** ([iterable]) ](https://docs.python.org/3.6/library/functions.html#set)
+Return a new set object, optionally with elements taken from iterable.
+
 [**setattr** (object, name, value)  ](https://docs.python.org/3.6/library/functions.html#setattr)
 
 This is the counterpart of getattr(). The arguments are an object, a string and an arbitrary value. The string may name an existing attribute or a new attribute. The function assigns the value to the attribute, provided the object allows it. For example, setattr(x, 'foobar', 123) is equivalent to x.foobar = 123.
@@ -261,6 +264,14 @@ This function is invoked by the import statement.
 
 ## Input-output
 
+[**input** ([prompt]) ](https://docs.python.org/3.6/library/functions.html#input)
+
+If the prompt argument is present, it is written to standard output without a trailing newline. The function then reads a line from input, converts it to a string (stripping a trailing newline), and returns that.
+If the readline module was loaded, then input() will use it to provide elaborate line editing and history features.
+
+[**open** (file, mode=’r’, buffering=-1, encoding=None, errors=None, newline=None, closefd=True, opener=None) ](https://docs.python.org/3.6/library/functions.html#open)
+
+Open file and return a corresponding file object. If the file cannot be opened, an OSError is raised.
 
 
 [**print** (*objects, sep=’ ‘, end=’\n’, file=sys.stdout, flush=False)  ](https://docs.python.org/3.6/library/functions.html#print)
@@ -270,6 +281,85 @@ All non-keyword arguments are converted to strings like str() does and written t
 The file argument must be an object with a write(string) method; if it is not present or None, sys.stdout will be used.
 
 
+## Numeric functions
+
+[**abs**(x) ](https://docs.python.org/3.6/library/functions.html#abs)
+
+Return the absolute value of a number. The argument may be an integer or a floating point number. If the argument is a complex number, its magnitude is returned.
+
+
+[**bin**(x) ](https://docs.python.org/3.6/library/functions.html#bin)
+
+Convert an integer number to a binary string prefixed with “0b”. The result is a valid Python expression. If x is not a Python int object, it has to define an __index__() method that returns an integer. 
+
+[class **bytes**([source[, encoding[, errors]]]) ](https://docs.python.org/3.6/library/functions.html#bytes)
+
+Return a new “bytes” object, which is an immutable sequence of integers in the range 0 <= x < 256. bytes is an immutable version of bytearray 
+
+
+[class **complex**([real[, imag]]) ](https://docs.python.org/3.6/library/functions.html#complex)
+
+Return a complex number with the value real + imag*1j or convert a string or number to a complex number. 
+
+[**divmod**(a, b) ](https://docs.python.org/3.6/library/functions.html#divmod)
+
+Take two (non complex) numbers as arguments and return a pair of numbers consisting of their quotient and remainder when using integer division. 
+
+[class **float** ([x]) ](https://docs.python.org/3.6/library/functions.html#float)
+
+Return a floating point number constructed from a number or string x.
+Changed in version 3.6: Grouping digits with underscores as in code literals is allowed.
+
+[**hex**(x) ](https://docs.python.org/3.6/library/functions.html#hex)
+
+Convert an integer number to a lowercase hexadecimal string prefixed with “0x”. 
+
+[class **int**(x=0) ](https://docs.python.org/3.6/library/functions.html#int)
+
+[class **int**(x, base=10) ](https://docs.python.org/3.6/library/functions.html#int)
+
+Return an integer object constructed from a number or string x, or return 0 if no arguments are given. If x is a number, return x.__int__(). For floating point numbers, this truncates towards zero.
+If x is not a number or if base is given, then x must be a string, bytes, or bytearray instance representing an integer literal in radix base. Optionally, the literal can be preceded by + or - (with no space in between) and surrounded by whitespace. A base-n literal consists of the digits 0 to n-1, with a to z (or A to Z) having values 10 to 35. The default base is 10. The allowed values are 0 and 2–36. Base-2, -8, and -16 literals can be optionally prefixed with 0b/0B, 0o/0O, or 0x/0X, as with integer literals in code. Base 0 means to interpret exactly as a code literal, so that the actual base is 2, 8, 10, or 16, and so that int('010', 0) is not legal, while int('010') is, as well as int('010', 8).
+The integer type is described in Numeric Types — int, float, complex.
+Changed in version 3.4: If base is not an instance of int and the base object has a base.__index__ method, that method is called to obtain an integer for the base. Previous versions used base.__int__ instead of base.__index__.
+Changed in version 3.6: Grouping digits with underscores as in code literals is allowed.
+
+[**oct**(x) ](https://docs.python.org/3.6/library/functions.html#oct)
+
+Convert an integer number to an octal string prefixed with “0o”. The result is a valid Python expression. If x is not a Python int object, it has to define an __index__() method that returns an integer. For example:
 
 
 
+
+[**pow**(x, y[, z]) ](https://docs.python.org/3.6/library/functions.html#pow)
+
+Return x to the power y; if z is present, return x to the power y, modulo z (computed more efficiently than pow(x, y) % z). The two-argument form pow(x, y) is equivalent to using the power operator: x**y.
+
+
+[**round**(number[, ndigits]) ](https://docs.python.org/3.6/library/functions.html#round)
+
+Return number rounded to ndigits precision after the decimal point. If ndigits is omitted or is None, it returns the nearest integer to its input.
+
+
+## Other
+
+
+[**chr**(i) ](https://docs.python.org/3.6/library/functions.html#chr)
+
+Return the string representing a character whose Unicode code point is the integer i. 
+
+[**ord**(c) ](https://docs.python.org/3.6/library/functions.html#ord)
+
+Given a string representing one Unicode character, return an integer representing the Unicode code point of that character. For example, ord('a') returns the integer 97 and ord('€') (Euro sign) returns 8364. This is the inverse of chr().
+
+[**compile**(source, filename, mode, flags=0, dont_inherit=False, optimize=-1) ](https://docs.python.org/3.6/library/functions.html#compile)
+
+Compile the source into a code or AST object. Refer to the ast module documentation for information on how to work with AST objects.
+
+[**eval**(expression, globals=None, locals=None) ](https://docs.python.org/3.6/library/functions.html#eval)
+
+The arguments are a string and optional globals and locals. If provided, globals must be a dictionary. If provided, locals can be any mapping object.
+
+[**exec**(object[, globals[, locals]]) ](https://docs.python.org/3.6/library/functions.html#exec)
+
+This function supports dynamic execution of Python code. 
